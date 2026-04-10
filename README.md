@@ -6,6 +6,13 @@ Welcome to the MasterFlyers project. This repository contains both the frontend 
 > **AI Context for Assistants:**
 > When working on this project, please note that there are **two** frontend applications and **one** backend application distributed across two main directories. Always check which part of the stack you are modifying.
 
+## 🧠 AI Workflow Skills
+These guides help AI assistants follow project-specific patterns:
+- [🚀 Development Workflow](dev-workflow.md) - How to run and test the full stack.
+- [🤖 Quiz Generation Strategy](quiz-gen-workflow.md) - Strategy pattern for AI-powered quizzes.
+- [🗄️ Database Schema Update](db-schema-workflow.md) - SQLModel & Alembic migrations via Docker.
+- [🛠️ Admin Dashboard Dev](admin-ui-workflow.md) - Patterns for Chakra UI, TanStack, and API clients.
+
 ## 📂 Project Structure
 
 ```mermaid
